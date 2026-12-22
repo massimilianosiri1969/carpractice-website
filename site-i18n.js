@@ -3,7 +3,7 @@
  'use strict';
  const languages={it:'Italiano',en:'English',de:'Deutsch',fr:'Français',es:'Español',pt:'Português',ru:'Русский',zh:'中文',hi:'हिन्दी',ja:'日本語'};
  const locales={it:'it-IT',en:'en-GB',de:'de-DE',fr:'fr-FR',es:'es-ES',pt:'pt-PT',ru:'ru-RU',zh:'zh-CN',hi:'hi-IN',ja:'ja-JP'};
- const version='20260927-1',key='carpractice.site.language',records=new WeakMap(),attrRecords=new WeakMap(),cache={it:{}},missing=new Set();
+ const version='20261222-1',key='carpractice.site.language',records=new WeakMap(),attrRecords=new WeakMap(),cache={it:{}},missing=new Set();
  const normalize=s=>String(s).replace(/\s+/g,' ').trim();
  let language='it',dictionary={},patterns=[],observer,queued=false,revision=0,picker,status;
  const excluded='script,style,textarea,input:not([type="submit"]),code,pre,[contenteditable],.user-message,[data-cp-preserve],[data-cp-whole],[translate="no"],#languagePreview,#languageLocale,.language-picker button';
